@@ -1,0 +1,5 @@
+{
+  "name": "Spellmaster",
+  "description": "A fun, interactive English learning app for kids to practice spelling, pronunciation, and listening skills for Cambridge Movers level.",
+  "requestFramePermissions": ["microphone"]
+}
